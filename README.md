@@ -5,4 +5,4 @@
 
 A single text message from a dog to its owner, written by a small Python program that outputs the entry to `/output/entry.txt`.
 
-At 1:12 a.m. I stared at the blank wall for 9 full minutes and barked once. Whatever was there left. You're welcome. Double breakfast at 7, please.
+At 1:12 a.m. I stared at the blank wall for 9 minutes and barked once. Whatever was there left. You're welcome. Double breakfast at 7, please. No negotiations.
